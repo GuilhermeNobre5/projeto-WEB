@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis globais */
+:root {
+    --cor-fundo: #0a0a23;
+    --cor-fonte: #f8f8ff;
+    --cor-destaque: #FFD700;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #0a0a23;
+    color: var(--cor-fonte);
+    line-height: 1.5;
+    padding: 10px;
+}
+
+/* Header */
+header#topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #11113b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 2.9rem;
+    color: var(--cor-destaque);
+}
+
+header img.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+/* Navegação */
+nav ul.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: #1c1c4d;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+nav ul.menu li a {
+    color: var(--cor-fonte);
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+nav ul.menu li a:hover {
+    color: var(--cor-destaque);
+}
+
+.bloco {
+    background-color: #181845;
+    border: 2px solid var(--cor-destaque);
+    border-radius: 19px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.bloco-aside {
+    background-color: #141437;
+    border: 2px solid var(--cor-destaque);
+    border-radius: 10px;
+    padding: 15px;
+    flex: 1 1 30%;
+    margin: 10px;
+}
+
+/* Imagens e acessibilidade */
+#dragao {
+    width: 10%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#mago {
+    width: 10%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#insta {
+    width: 2%;
+    border-radius: 2px;
+    margin-top: 2px;
+}
+#face{
+    width: 2%;
+    border-radius: 2px;
+    margin-top: 2px;
+}
+
+#git{
+    width: 2%;
+    border-radius: 2px;
+    margin-top: 2px;
+}
+
+img[alt] {
+    border-radius: 5px;
+    width: 50%;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #0f0f2f;
+    border-radius: 10px;
+}
+
+.redes-sociais a {
+    margin: 0 10px;
+}
+
+@media (max-width: 500px) {
+    nav ul.menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #conteudo-principal {
+        flex-direction: column;
+    }
+
+    .bloco-aside {
+        order: 1;
+    }
+}
